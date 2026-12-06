@@ -13,7 +13,7 @@ concurrency:
   # main ではコミットごとに検証結果を残すため、キャンセルしない
   cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
-# ジョブ名を変更する場合は、組織の Repository Rulesets の必須ステータスチェックも更新する
+# ジョブ名を変更する場合は、組織のルールセットの必須ステータスチェックも更新する
 jobs:
   lint:
     # 再利用可能なワークフローの変更をマージ前に検証するために相対参照で呼ぶ
