@@ -3,7 +3,7 @@ name: pull-request-title
 on:
   workflow_call:
 
-# ジョブ名を変更する場合は、組織の Repository Rulesets の必須ステータスチェックも更新する
+# ジョブ名を変更する場合は、組織のルールセットの必須ステータスチェックも更新する
 jobs:
   pull-request-title:
     runs-on: ubuntu-latest

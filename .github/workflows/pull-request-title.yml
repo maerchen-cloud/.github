@@ -11,7 +11,7 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
-# ジョブ名を変更する場合は、組織の Repository Rulesets の必須ステータスチェックも更新する
+# ジョブ名を変更する場合は、組織のルールセットの必須ステータスチェックも更新する
 jobs:
   pull-request-title:
     # 再利用可能なワークフローの変更をマージ前に検証するために相対参照で呼ぶ

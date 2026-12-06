@@ -3,7 +3,7 @@ name: lint
 on:
   workflow_call:
 
-# ジョブ名を変更する場合は、組織の Repository Rulesets の必須ステータスチェックも更新する
+# ジョブ名を変更する場合は、組織のルールセットの必須ステータスチェックも更新する
 jobs:
   lint:
     runs-on: ubuntu-latest
