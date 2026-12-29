@@ -11,7 +11,7 @@
 | --- | --- |
 | `.github/ISSUE_TEMPLATE/` | Issue のテンプレート |
 | `.github/PULL_REQUEST_TEMPLATE.md` | プルリクエストのテンプレート |
-| `.github/CONTRIBUTING.md` | 組織共通のコントリビューションの規約 |
+| `.github/CONTRIBUTING.md` | 組織共通の開発規約 |
 
 ## 再利用可能なワークフロー
 
@@ -115,4 +115,4 @@ lefthook run pre-commit --all-files
 
 | ドキュメント | 内容 |
 | --- | --- |
-| [コントリビューションガイド](.github/CONTRIBUTING.md) | 組織共通のコントリビューションの規約 |
+| [コントリビューションガイド](.github/CONTRIBUTING.md) | 組織共通の開発規約 |
