@@ -16,18 +16,18 @@
       "automerge": false
     },
     {
-      "description": "0.x の minor の更新は互換性を壊しうるため自動マージしない",
+      "description": "0.x の minor の更新は互換性がなくなるおそれがあるため自動マージしない",
       "matchUpdateTypes": ["minor"],
       "matchCurrentVersion": "/^v?0\\./",
       "automerge": false
     },
     {
-      "description": "Python の patch の更新を minor の更新のマージを待たずに作成するため別のブランチにする",
+      "description": "Python の patch の更新が minor の更新の手動マージを待たないように分ける",
       "matchDepNames": ["python"],
       "separateMinorPatch": true
     },
     {
-      "description": "Python の minor と major の更新は互換性を壊しうるため自動マージしない",
+      "description": "Python の minor と major の更新は互換性がなくなるおそれがあるため自動マージしない",
       "matchDepNames": ["python"],
       "matchUpdateTypes": ["minor", "major"],
       "automerge": false
