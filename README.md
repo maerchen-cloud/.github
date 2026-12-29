@@ -11,14 +11,14 @@
 | --- | --- |
 | `.github/ISSUE_TEMPLATE/` | Issue のテンプレート |
 | `.github/PULL_REQUEST_TEMPLATE.md` | プルリクエストのテンプレート |
-| `.github/CONTRIBUTING.md` | 組織共通の開発規約 |
+| `.github/CONTRIBUTING.md` | 組織共通のコントリビューションの規約 |
 
 ## 再利用可能なワークフロー
 
 | ファイル | 内容 |
 | --- | --- |
 | `reusable-lint.yml` | 静的解析で違反がなく、整形による差分もないことを検証する |
-| `reusable-secret-scan.yml` | シークレットの混入を検証する |
+| `reusable-secret-scan.yml` | シークレットの混入を検査する |
 | `reusable-pull-request-title.yml` | プルリクエストのタイトルを検証する |
 | `reusable-add-to-project.yml` | private のリポジトリーの Issue を組織の Project に追加する |
 
@@ -115,4 +115,4 @@ lefthook run pre-commit --all-files
 
 | ドキュメント | 内容 |
 | --- | --- |
-| [コントリビューションガイド](.github/CONTRIBUTING.md) | 組織共通の開発規約 |
+| [コントリビューションガイド](.github/CONTRIBUTING.md) | 組織共通のコントリビューションの規約 |
