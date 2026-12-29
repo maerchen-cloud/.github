@@ -29,7 +29,7 @@ pre-commit:
       # コメントを含む JSON は jq で解析できないため除外する
       exclude:
         - .devcontainer/devcontainer.json
-      # まとめて渡すと空のファイルを見逃し、失敗したファイルも特定できないため、1 ファイルずつ検査する
+      # ファイルをまとめて指定した場合は、空のファイルを見逃し、失敗したファイルも特定できないため、1 ファイルずつ検査する
       run: |
         exit_code=0
         for file in {staged_files}; do
@@ -41,17 +41,18 @@ pre-commit:
         exit $exit_code
 
     - name: typo-check
-      # ファイルを明示的に渡すと .typos.toml の除外設定が無視されるため --force-exclude を付ける
+      # ファイルを明示的に指定した場合は、.typos.toml の除外設定が無視される
+      # そのため、--force-exclude を指定する
       run: typos --force-exclude {staged_files}
 
     - name: secret-scan
       run: gitleaks git --staged --no-banner
-      # CI では staged がなく空振りするためスキップする
+      # CI ではステージされた変更がなく、検査する対象がないためスキップする
       skip:
         - run: test "${CI}" = "true"
 
 commit-msg:
   jobs:
     - name: commit-message-lint
-      # コミットメッセージが Conventional Commits に沿うか検証する
+      # コミットメッセージが Conventional Commits に準拠するか検証する
       run: cog verify --ignore-merge-commits --ignore-fixup-commits --file {1}
