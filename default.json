@@ -22,7 +22,7 @@
       "automerge": false
     },
     {
-      "description": "Python の patch の更新を minor の更新のマージを待たずに作成するため別のブランチにする",
+      "description": "Python の patch の更新が minor の更新の手動マージを待たないように分ける",
       "matchDepNames": ["python"],
       "separateMinorPatch": true
     },
