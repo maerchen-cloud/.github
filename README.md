@@ -17,7 +17,7 @@
 
 | ファイル | 内容 |
 | --- | --- |
-| `reusable-lint.yml` | コードの整形と Lint を検証する |
+| `reusable-lint.yml` | コードの整形と静的解析の結果を検証する |
 | `reusable-secret-scan.yml` | シークレットの混入を検証する |
 | `reusable-pull-request-title.yml` | プルリクエストのタイトルを検証する |
 | `reusable-add-to-project.yml` | private のリポジトリーの Issue を組織の Project に追加する |
@@ -32,8 +32,8 @@ jobs:
 
 ## Renovate
 
-`default.json` では Renovate の共通設定を定義する。
-各リポジトリーは `renovate.json` の `extends` で次のように Renovate の共通設定を参照する。
+`default.json` では、組織共通の Renovate のプリセットを定義する。
+各リポジトリーは、`renovate.json` の `extends` で、次のようにこのプリセットを参照する。
 
 ```json
 {
