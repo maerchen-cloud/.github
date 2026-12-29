@@ -1,6 +1,6 @@
 ---
-name: バグ報告
-about: 不具合の報告
+name: 不具合の報告
+about: 不具合を報告する
 title: ""
 type: Bug
 assignees: ""
@@ -28,5 +28,5 @@ assignees: ""
 
 <!--
 不具合を確認したコミットの ID を書く。
-OS に依存する不具合の場合は、OS も書く。
+OS に依存する可能性がある場合は、OS も書く。
 -->

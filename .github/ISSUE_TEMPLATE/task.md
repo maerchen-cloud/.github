@@ -1,6 +1,6 @@
 ---
 name: タスク
-about: 機能の追加、改善、調査などの作業
+about: 機能の追加、改善、調査などの作業を依頼する
 title: ""
 type: Task
 assignees: ""

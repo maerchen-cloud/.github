@@ -12,7 +12,7 @@ assignees: ""
 
 ## 反映元のプルリクエスト
 
-<!-- 反映元のプルリクエストを、maerchen-cloud/example#12 の形式で書く -->
+<!-- 反映元のプルリクエストを、`maerchen-cloud/example#12` の形式で書く -->
 
 ## 補足
 
