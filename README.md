@@ -30,6 +30,18 @@ jobs:
     uses: maerchen-cloud/.github/.github/workflows/reusable-lint.yml@main
 ```
 
+lefthook の検査に依存関係のインストールなどの準備が必要な場合は、`reusable-lint.yml` の `setup-task` を指定する。
+`setup-task` には、呼び出し元の `mise.toml` で定義したタスクの名前を書く。
+指定したタスクは、lefthook の検査より前に実行される。
+
+```yaml
+jobs:
+  lint:
+    uses: maerchen-cloud/.github/.github/workflows/reusable-lint.yml@main
+    with:
+      setup-task: <タスクの名前>
+```
+
 ## Renovate
 
 `default.json` では、組織共通の Renovate のプリセットを定義する。

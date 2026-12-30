@@ -2,6 +2,11 @@ name: lint
 
 on:
   workflow_call:
+    inputs:
+      setup-task:
+        description: lefthook の検査より前に実行する mise のタスクの名前
+        type: string
+        required: false
 
 # ジョブ名を変更する場合は、組織のルールセットの必須ステータスチェックも更新する
 jobs:
@@ -13,6 +18,12 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+
+      - name: setup
+        if: inputs.setup-task != ''
+        env:
+          SETUP_TASK: ${{ inputs.setup-task }}
+        run: mise run "$SETUP_TASK"
 
       - name: format and lint
         run: lefthook run pre-commit --all-files
