@@ -31,7 +31,7 @@ jobs:
 ```
 
 lefthook の検査に依存関係のインストールなどの準備が必要な場合は、`reusable-lint.yml` の `setup-task` を指定する。
-`setup-task` には、呼び出し元の `mise.toml` で定義したタスクの名前を書く。
+`setup-task` には、呼び出し元のリポジトリーで定義した mise のタスクの名前を書く。
 指定したタスクは、lefthook の検査より前に実行される。
 
 ```yaml
